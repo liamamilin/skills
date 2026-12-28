@@ -11,6 +11,7 @@
 | 独立判断与反虚假平衡 | 跨领域分析中校准证据、检验反例相关性，避免迎合及机械平衡 | `skills/independent-judgment/` |
 | 操作案例库生成器 | 调研任意操作性领域，建立任务分类、完整可运行案例和可查阅的 Gallery | `skills/operation-gallery-generator/` |
 | 结构分析与趋势推演 | 从经济激励、制度规则和现实约束分析社会与经济问题，判断主导因素，推演长期趋势与极端情景 | `skills/sharp-structural-analysis/` |
+| 认知种子生长 | 从认知种子递归生长面向实践的领域认知体系，识别机制、依赖、问题和处理方式 | `skills/seed-domain-growth/` |
 
 ## 新增技能
 
