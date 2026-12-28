@@ -1,0 +1,4 @@
+interface:
+  display_name: "领域资源映射 · Domain Resource Mapping"
+  short_description: "将领域需求映射到可验证、可组合的现实资源"
+  default_prompt: "使用 $domain-resource-mapping，为这个领域模型匹配可执行资源。"
