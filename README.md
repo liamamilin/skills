@@ -14,6 +14,8 @@
 | 认知种子生长 | 从认知种子递归生长面向实践的领域认知体系，识别机制、依赖、问题和处理方式 | `skills/seed-domain-growth/` |
 | 领域案例校准 | 利用真实案例、反例和独立验证案例修正领域认知模型，避免过拟合 | `skills/domain-case-calibration/` |
 
+| 领域资源映射 | 将领域需求映射到可验证、可组合的现实资源 | `skills/domain-resource-mapping/` |
+
 ## 新增技能
 
 新建 `skills/<kebab-slug>/SKILL.md`，按同样格式写，配套示例放 `examples/`，并在目录表里加一行。
