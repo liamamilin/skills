@@ -1,0 +1,4 @@
+interface:
+  display_name: "领域案例校准 · Domain Case Calibration"
+  short_description: "以真实案例与独立验证集修正领域认知模型，防止伪因果、遗漏及过拟合"
+  default_prompt: "使用 $domain-case-calibration，利用真实案例校准这个领域认知模型。"
